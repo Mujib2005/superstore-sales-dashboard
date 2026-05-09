@@ -25,7 +25,8 @@ This project is an interactive Excel dashboard built using the Superstore datase
 - Profit Margin
 
 ## Dashboard Preview
-(Add dashboard screenshot here)
+![Dashboard](dashbord.png)
+
 
 ## Insights
 - West region generated highest sales
