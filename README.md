@@ -1,4 +1,3 @@
-# superstore-sales-dashboard
 # Superstore Sales Dashboard (Excel Project)
 
 ## Project Overview
@@ -39,4 +38,4 @@ This project is an interactive Excel dashboard built using the Superstore datase
 - dashboard.png
 
 ## Author
-Your Name
+Mujib Malik
